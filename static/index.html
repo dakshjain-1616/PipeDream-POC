@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pipedream Connect Chat</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">
+      <span class="mark"></span>
+      <div>
+        <div class="brand">Pipedream</div>
+        <div class="brand-sub">chat · poc</div>
+      </div>
+    </div>
+
+    <div class="side-section">
+      <div class="side-label">Integrations</div>
+      <div id="integrations"><div class="log-row">Loading...</div></div>
+    </div>
+
+    <div class="side-section">
+      <div class="side-label">Status</div>
+      <div class="status-row"><span class="dot" id="dot-pipedream"></span><span>Pipedream</span><span class="dim" id="lbl-pipedream">…</span></div>
+      <div class="status-row"><span class="dot" id="dot-llm"></span><span>OpenRouter</span><span class="dim" id="lbl-llm">…</span></div>
+    </div>
+
+    <div class="side-section">
+      <div class="side-label">Capabilities</div>
+      <div id="capabilities" class="log"></div>
+    </div>
+
+    <div class="side-section side-foot">
+      <div class="side-label">Activity</div>
+      <div id="log" class="log"></div>
+    </div>
+  </aside>
+
+  <main class="chat">
+    <header class="chat-head">
+      <div>
+        <h1>Engineering assistant</h1>
+        <div class="sub">connect github & drive — then ask anything across them</div>
+      </div>
+      <div class="head-tools">
+        <button class="btn ghost tiny" id="resync-btn">↻ sync</button>
+      </div>
+    </header>
+
+    <div class="messages" id="messages">
+      <div class="empty-state">
+        <div class="empty-mark"></div>
+        <div class="empty-title">UI loaded.</div>
+        <div class="empty-sub">If controls do not populate, open DevTools console.</div>
+      </div>
+    </div>
+
+    <form class="composer" id="composer">
+      <textarea id="prompt" rows="1" placeholder="Message the assistant…" autocomplete="off"></textarea>
+      <button class="send" type="submit" id="send" disabled>Send</button>
+    </form>
+  </main>
+
+  <div id="modal" class="modal-backdrop" style="display:none;">
+    <div class="modal">
+      <div class="modal-label">Authorize via Pipedream Connect</div>
+      <h2 id="modal-title">Connect provider</h2>
+      <p class="hint">Open link below and authorize.</p>
+      <div class="link-box" id="link-url">—</div>
+      <div class="actions">
+        <a class="btn primary" id="open-link" href="#" target="_blank" rel="noopener">Open authorize page ↗</a>
+        <button class="btn ghost" id="copy-link">Copy link</button>
+        <button class="btn ghost" id="close-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

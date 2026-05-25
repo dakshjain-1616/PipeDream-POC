@@ -1,0 +1,1675 @@
+{
+  "operators": [
+    {
+      "id": "me",
+      "name": "Me",
+      "username": "me@local",
+      "created_at": "2026-05-22T11:56:23Z"
+    }
+  ],
+  "links": [
+    {
+      "operator_id": "me",
+      "provider": "github",
+      "account_id": "apn_lmh1Qrv",
+      "linked_at": "2026-05-25T12:35:39Z",
+      "last_seen": "2026-05-25T14:26:06Z",
+      "source": "sync",
+      "login": "Dakshjain1604",
+      "name": "Dakshjain1604"
+    }
+  ],
+  "sessions": [
+    {
+      "operator_id": "me",
+      "session_id": "94612",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiRWdtRWpOSC11QUoyUGg5ci1mM1o5eC0yUjFsUXNGQWs0eDdMbk1TMFhDenpKVGkxY0czdlVmcUZJQV9lTFVJVWZEYTUzNnBrZ3JFNzRBT2RNeHgzYncifQ",
+      "created_at": "2026-05-22T12:18:25Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94645",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiM3Z6a0pvMTc4QnRmTTFxa2RzNnNvUUsyVjJjS3l2ZjlXdWRPY2diaHV1ZWxRMTNIWmNtTWc1bHF5MHpUNkd0Y0h3SFZ3R2Z6TDJ1aDVId3I5b25UY1EifQ",
+      "created_at": "2026-05-22T12:23:28Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94646",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiaFQyRlg3aTFvam1IYWlDVHd4dmdZdHRfZnB4a2thUFdtWTM5cUFldDZwbGVGeHlfLWZhUVRDWEY0UUVwWnRSTmNIWG1veVpUWVNYZTdlUmRaMV92cmcifQ",
+      "created_at": "2026-05-22T12:26:17Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94678",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiM3NYN0ZPSmNia2pRWkN4dmJ3amJOWHpXYVZJTWF1aExfTzVmbE9MS2VGajdTRHp5SklrMjQ1TVJHaUZLcE5UVEZxdmhWVmdaRktaYURqbnMxN0tad0EifQ",
+      "created_at": "2026-05-22T12:39:20Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94679",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiZkl4QUtjLXFmUWxoY3JEdjFVRnNDVm1kRVlEb3lHaVpiekpSdlUzUV90cUkzQzVEMlNjM24wYXpnR2xSWTVBczN6ak1DMnFTZGNVdnZQVVUtVkFIU2cifQ",
+      "created_at": "2026-05-22T12:39:56Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94712",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoieUtrbjk0cHJLR0VGdU9QczZKRWd1YkRTcWU3a3p1M3VEdV9famdjMG1wbnhfZE9zR2MzOUFMSVNGcDVnM1ZWeVNhNlNsUFBoQlZ0SFZPTHlqNzJDUmcifQ",
+      "created_at": "2026-05-22T12:51:30Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "94713",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiZEloZXIwZThldndtbnV6cDJ6enRYdHIycTZXVzIwV2dyZGQzaERFMWItcFBWZ3diNENDYTJ3Mlh3YnNDcnNGc2FydDh6ZjU4WEtGNmY4OGR1VDBzS3cifQ",
+      "created_at": "2026-05-22T12:51:31Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "95239",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiV0RrZVBLQzJNSjBVb3lJYUpBaWxYOG1HdUM1VTJ3V3RIcVlHMk96TDM4MWExQmNmTmo0YjRmMURYaGdzQnU3S0JlZWZoMHNEWUV0elhxbXVyWXNURHcifQ",
+      "created_at": "2026-05-23T06:42:46Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "95272",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiNFVvNE8zamZpRV8wdlVOYU1Mby1YWGhOUmE5cVl0OGlIcFpSdlE4V19KUS16Skw2OEhidXlHY0NPcWp0QS1rN2xQb1dyZjBlMVFlQWRJS1YxN1pOeEEifQ",
+      "created_at": "2026-05-23T06:46:24Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "95305",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiLThkUlJ6Z055MFdLS3RGdmRBUEYxRUVHc0tqOWhhaklDVXV6aHBramQ5T0xIbHY1SGE0c1FBb2Q5dmQ3QXpFd3FtTjdvelNjZXktRDR1SHJMSXdpa2cifQ",
+      "created_at": "2026-05-23T06:49:00Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "95371",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiQnpkcEIwemw1TEVPUVJoY0RrMFJtM0NhQ0tjX0dweDlXTUxFSml0b01vV1o3SmpheFM3NHZVelBfbHhHLU8zMlNRTVJrT0h5V0pSbmlLMjE0Z3dBQmcifQ",
+      "created_at": "2026-05-23T08:22:02Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "97285",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiVW0tNkVTR2JpRFpDcXZFNnNuRFlVS1ZrWWJoWWNFTkNUZGlld0JUMC0wSnRlZEJyZ284eXZGYXJnRy05VlRaelA3WnRvWkM3LXlxbWpYS2ExN3RNQ0EifQ",
+      "created_at": "2026-05-25T06:39:38Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "97351",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiVk9xaUUtdk9tc1JuQ0Q5VVlaYnkyNm1TVDRiZlN1LUplanlGRURTbktEcWRsUTRPdkJFZ0xJN25lWlZQVXZ1VHA2UDFWaHhyOGtGamZzb3NQY0Z0a3cifQ",
+      "created_at": "2026-05-25T08:46:13Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "97450",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiOWJUdUdDRmdEWnptUUVrOGxxcDRQSmE2QTBWTTh4eERvSnhkemEtZDZWaXg5U1hKc2pqYXNBXzN0aGtZeE94TF9pbzRybEVySEJfTTBQRWdXb1otYmcifQ",
+      "created_at": "2026-05-25T11:17:39Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "97483",
+      "auth_link_url": "https://app.stackone.com/hub/embedded?token=eyJyZWdpb25fc2x1ZyI6InVzMSIsInRva2VuIjoiZnNJWFRLZFprZVRUVk8yTElxekMzNGE3XzZpWV9ualItRXNEZk5iUDFWQnNTNGI2ZDlNQ2hiXzJuS1N1UDFNckwxb2pDV0VYNTlZdWM2QlNXUHFabFEifQ",
+      "created_at": "2026-05-25T11:23:27Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_89cfbb9dcb8120b5fc5313059a4490cb&connectLink=true",
+      "created_at": "2026-05-25T11:24:45Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_dc7c76a7ce11ad988c769932063caf2c&connectLink=true",
+      "created_at": "2026-05-25T11:26:07Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_0791da85d17c6da6cbee71d60bb0711a&connectLink=true",
+      "created_at": "2026-05-25T12:11:51Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_6251deeefe43a1b0ec7561968fdfe2c4&connectLink=true",
+      "created_at": "2026-05-25T12:13:00Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_e3d5c0ddb2730ff584b53b0456744b59&connectLink=true",
+      "created_at": "2026-05-25T12:17:22Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_81c158be8b0ebe24b539ac86a37341a0&connectLink=true",
+      "created_at": "2026-05-25T12:17:27Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_89f7339fafc13cdd3011be13252d0103&connectLink=true",
+      "created_at": "2026-05-25T12:19:51Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_ac3842d0523855016e99bea8748b5f9d&connectLink=true&app=github",
+      "created_at": "2026-05-25T12:35:20Z"
+    },
+    {
+      "operator_id": "me",
+      "session_id": "",
+      "auth_link_url": "https://pipedream.com/_static/connect.html?token=ctok_a11a90c3e4c961fbb9ac400972437cc8&connectLink=true&app=github",
+      "created_at": "2026-05-25T12:35:22Z"
+    }
+  ],
+  "log": [
+    {
+      "ts": "2026-05-22T12:18:25Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-22T12:23:28Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-22T12:26:17Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-22T12:26:48Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyyy tell me about the repos i have on github",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:27:24Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "give me total number of them",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:28:34Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "give me totla number of repos i have",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:32:30Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy tell me about this repo , what is this about  , https://github.com/dakshjain-1616/-Needle-26M-vs-Qwen3-0.6B-CPU-Function-Call-Benchmark",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:33:10Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "caan we raise a pr here",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:36:40Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what was the first repo i made",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:37:56Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright then what about calorie tracker rpeo , raise a pr there with udpted readme",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T12:39:20Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-22T12:39:56Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-22T12:51:30Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-22T12:51:31Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-22T13:17:44Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey what is the latest version of open ais gpt right now ?",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T13:23:45Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what year is it according to your now() tool?",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-22T13:24:12Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "call now() again",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T05:59:15Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T05:59:18Z",
+      "level": "error",
+      "message": "chat.exception",
+      "error": "Error fetching tools: unhandled errors in a TaskGroup (1 sub-exception)"
+    },
+    {
+      "ts": "2026-05-23T06:08:41Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyyyy",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:08:42Z",
+      "level": "error",
+      "message": "chat.exception",
+      "error": "Error fetching tools: unhandled errors in a TaskGroup (1 sub-exception)"
+    },
+    {
+      "ts": "2026-05-23T06:11:12Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyyy",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:11:13Z",
+      "level": "error",
+      "message": "chat.exception",
+      "error": "Error fetching tools: unhandled errors in a TaskGroup (1 sub-exception)"
+    },
+    {
+      "ts": "2026-05-23T06:13:12Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:13:18Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:13:37Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "helllooo",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:13:47Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:13:50Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:14:01Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:14:10Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hiii",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:26:46Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hi",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:33:13Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hello",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:34:20Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hi"
+    },
+    {
+      "ts": "2026-05-23T06:37:35Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T06:41:28Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T06:41:57Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there how are you",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:42:30Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "see my repo blogs repo , i want to see the contents of the new_project.md there can you do this",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:42:44Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-23T06:42:46Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-23T06:43:18Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "see my repo blogs repo , i want to see the contents of the new_project.md there can you do this",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:45:39Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "whast is the latest model of hyundai verna in india",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:46:21Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright what all can you do for me",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:46:24Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-23T06:47:46Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "okay then in the repo blogs repo , do this , remove the  contents of new_project.md and raise a pr",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:49:00Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-23T06:49:53Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright see the drive and see what all videos do i hve in the demo_video folder",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:56:57Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "show my drive folders",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:57:38Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-23T06:57:41Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "how are you"
+    },
+    {
+      "ts": "2026-05-23T06:57:58Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "great lets see how many videos do i have in my drive and its size",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:58:46Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there how are you",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T06:59:05Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hve access to my google drive ?",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T07:04:25Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there bro",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T07:19:33Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "give me my drive content",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T07:33:24Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T07:34:08Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it in utc right now",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T07:37:19Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it in utc right now",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:04:31Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T08:04:43Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it in utc right now? use your now tool",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:05:35Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-23T08:19:05Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-23T08:19:20Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "get me the drive contents , what is there in the demo_vid folder",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:21:59Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-23T08:22:02Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-23T08:22:47Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "check now",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:29:28Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "give me the list of repos i have",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:31:23Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "only 4 arent these super less",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T08:49:13Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it in utc right now? use now and show full tool output",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:02:22Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey there how are you",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:03:13Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "okay tell me how many github repos do i actually have right now",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:16:59Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "summarize what tools you can use and then tell current utc time",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:21:35Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "list down the repos i have ? eeach one with name",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:24:43Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey , give me githubrepos , make my repo blogs repo have a new readme file and raise a pr for it",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:26:38Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey , give me githubrepos , make my repo blogs repo have a new readme file and raise a pr for it",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:29:10Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey , give me githubrepos , make my repo blogs repo have a new readme file and raise a pr for it",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:32:22Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey , give me githubrepos , make my repo blogs repo have a new readme file and raise a pr for it",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:46:37Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T09:46:41Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it in utc now",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T09:46:42Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "hey , give me githubrepos , make my repo blogs repo have a new readme file and raise a pr for it",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T10:17:18Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "make my repo blogs repo have a new readme file and raise a pr",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:22:32Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-23T11:22:33Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what is 2+2?",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:23:03Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use the calculator tool to compute 17*23",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:23:12Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "fetch https://example.com and tell me what it says",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:24:10Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what time is it (use the now tool)",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:29:12Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use shell_exec_safe to run: ls",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:29:36Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use filesystem_read tool with path=CLAUDE.md max_chars=300",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:29:53Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use filesystem_read tool with path=.env max_chars=200",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:39:26Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use shell_exec_safe with command=\"ls\"",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:39:44Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "use filesystem_write to create .github/test.yml with content hello in create mode",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:39:52Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hi"
+    },
+    {
+      "ts": "2026-05-23T11:42:20Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-23T11:42:29Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "how many repos do i have ?",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:44:49Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright whcih has the most starts btw",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:45:33Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright , maek the reameme better for this benchamark eval and raise a pr",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:50:15Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "can you raise a pr ther eor waht ??",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:50:53Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "for the above repo you gave me improvements right , now raise a pr for it please",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T11:53:32Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "lets see my drive what all does it have",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-23T12:06:08Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "who am i? what accounts are connected?",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T06:37:57Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-25T06:38:35Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "can you push a pr on my repo-blogs repo , which basically fine tunes the readme file and makes it better",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T06:39:36Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "github",
+      "removed": 1
+    },
+    {
+      "ts": "2026-05-25T06:39:38Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T06:40:11Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "retry please do this push a pr on my repo-blogs repo , which basically fine tunes the readme file and makes it better",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T07:05:52Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hi"
+    },
+    {
+      "ts": "2026-05-25T07:06:04Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what is my gihub repos most starred repo ?",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T07:08:00Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "nothihn more than 10 stars ? are you tootall sure",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T08:46:11Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "google-drive",
+      "removed": 1
+    },
+    {
+      "ts": "2026-05-25T08:46:13Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "google-drive"
+    },
+    {
+      "ts": "2026-05-25T11:15:22Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "heyy there",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T11:15:48Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "how many repos do i have in github please tell me this !! ,",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T11:17:37Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "github",
+      "removed": 1
+    },
+    {
+      "ts": "2026-05-25T11:17:39Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T11:23:27Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T11:23:49Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-25T11:24:02Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "tell me what are the repos i have in my github >",
+      "providers": [
+        "github",
+        "googledrive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T11:24:08Z",
+      "level": "warn",
+      "message": "connect.provider_param_failed",
+      "provider": "github",
+      "pipedream_key": "github",
+      "error": "headers: {'date': 'Mon, 25 May 2026 11:24:08 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '89ed4044-4a63-4c23-9112-ad2147cf58f5', 'x-runtime': '0.037385'}, status_code: 400, body: {'error': 'Invalid scopes: *'}"
+    },
+    {
+      "ts": "2026-05-25T11:24:10Z",
+      "level": "error",
+      "message": "connect.failed",
+      "provider": "github",
+      "error": "headers: {'date': 'Mon, 25 May 2026 11:24:10 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '69174eea-23fd-43c2-8dcb-1b246c9704f9', 'x-runtime': '0.049007'}, status_code: 400, body: {'error': 'Invalid scopes: *'}"
+    },
+    {
+      "ts": "2026-05-25T11:24:29Z",
+      "level": "warn",
+      "message": "connect.provider_param_failed",
+      "provider": "github",
+      "pipedream_key": "github",
+      "error": "headers: {'date': 'Mon, 25 May 2026 11:24:29 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'a3305bae-bff6-4287-9d66-85872803abb8', 'x-runtime': '0.033713'}, status_code: 400, body: {'error': 'expires_in cannot exceed 14400 seconds (4 hours)'}"
+    },
+    {
+      "ts": "2026-05-25T11:24:31Z",
+      "level": "error",
+      "message": "connect.failed",
+      "provider": "github",
+      "error": "headers: {'date': 'Mon, 25 May 2026 11:24:31 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '2ee8e4d8-3e66-49a5-8343-ec77118e667e', 'x-runtime': '0.033439'}, status_code: 400, body: {'error': 'expires_in cannot exceed 14400 seconds (4 hours)'}"
+    },
+    {
+      "ts": "2026-05-25T11:24:45Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T11:26:07Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:11:18Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hello"
+    },
+    {
+      "ts": "2026-05-25T12:11:30Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:30 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '84811002-3dcc-4a29-bd15-89e38aee17e3', 'x-runtime': '0.032754'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:32Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:32 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '4d361ecb-9616-41af-b48d-f215b63a6b23', 'x-runtime': '0.037871'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:33Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "hey there"
+    },
+    {
+      "ts": "2026-05-25T12:11:42Z",
+      "level": "warn",
+      "message": "chat.live_account_check_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:42 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'a08777aa-d04a-493b-b7f8-c727dcc7a0bb', 'x-runtime': '0.056843'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:42Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "what all github repos do i have ?",
+      "providers": [
+        "github",
+        "google_drive"
+      ]
+    },
+    {
+      "ts": "2026-05-25T12:11:45Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "github",
+      "removed": 1
+    },
+    {
+      "ts": "2026-05-25T12:11:48Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:48 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '55303980-3cc9-4516-bf9c-a99c4dc3da48', 'x-runtime': '0.084962'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:48Z",
+      "level": "info",
+      "message": "disconnect.local",
+      "provider": "google-drive",
+      "removed": 1
+    },
+    {
+      "ts": "2026-05-25T12:11:51Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:11:52Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:52 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '087d3497-5f8b-445c-aaf6-3139a8ac7177', 'x-runtime': '0.053477'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:54Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:54 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '0da81fd5-edd5-4092-b0ec-b0a632308445', 'x-runtime': '0.051337'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:55Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:55 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '18eaf818-426a-43f5-a1a2-25634df99c76', 'x-runtime': '0.040924'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:58Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:57 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '6a74b907-e8a4-4861-bce2-80e9ffc8b57e', 'x-runtime': '0.048097'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:11:59Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:11:59 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'c4d8427f-89e8-4511-973c-11d31c8dbce0', 'x-runtime': '0.032228'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:02Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:02 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '12e447f1-0509-475a-a01d-9b7ef9101846', 'x-runtime': '0.060897'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:04Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:04 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '99f03e9b-dfd7-4c49-ad3a-32b24028e728', 'x-runtime': '0.046843'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:09Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:09 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '04553728-9237-44c2-9bed-e7d84ad7e510', 'x-runtime': '0.040539'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:09Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:09 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '0dee1444-941f-4ab0-9edf-7867d9c407a8', 'x-runtime': '0.104318'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:11Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:11 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '95ff26c5-5a55-4092-afd2-aad9df87ad69', 'x-runtime': '0.035437'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:16Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:16 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '5d7f815e-f51d-4447-9c32-43f72d45bbfc', 'x-runtime': '0.044592'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:18Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:18 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '561cf9b1-8452-4365-aa4d-2a935ae6c031', 'x-runtime': '0.061636'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:19Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:19 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '4bae8bb3-d264-4f41-b7fa-82795dc435d0', 'x-runtime': '0.046284'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:23Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:23 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'c51930e7-f8ba-4d3c-a421-918c9b31a121', 'x-runtime': '0.037011'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:25Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:25 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '66eeb46c-d858-4328-8200-7c02744b4338', 'x-runtime': '0.035027'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:30Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:30 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'a47968a2-f9c8-4127-a2ae-6daf6f74b26b', 'x-runtime': '0.042167'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:30Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:30 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '41b68667-84b8-4cad-bd39-a4f942750f76', 'x-runtime': '0.037283'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:32Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:32 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '7bd9ac2b-be1b-4b32-8aea-5688b09b598a', 'x-runtime': '0.051049'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:37Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:37 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '87fb0c83-31af-4919-8b38-0c615ee3eb5b', 'x-runtime': '0.042035'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:39Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:39 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'c4db2d04-1e8f-4fe0-881f-ed45a7ce184d', 'x-runtime': '0.134584'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:40Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:39 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '2ed521d0-1bf4-40ba-977f-64dc278647f6', 'x-runtime': '0.036339'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:45Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:44 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '1d2bd8f9-56f2-4c68-97b3-3421f4274ed1', 'x-runtime': '0.049641'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:47Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:46 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '2b38929f-5d53-4038-9deb-ea2ca01e3c25', 'x-runtime': '0.076988'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:49Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:49 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '12a0c8bd-341a-4211-a09c-79cb507e9b4c', 'x-runtime': '0.034334'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:51Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:51 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '47cc6ab9-15b4-43b2-8280-6ad1a16dbd0b', 'x-runtime': '0.053982'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:53Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:53 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '4869a4c2-11d9-4c2b-829d-d9535a0ad59e', 'x-runtime': '0.064932'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:58Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:58 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '6fbe6be0-e8db-4ce6-b603-5d78ca7a8e1f', 'x-runtime': '0.045984'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:59Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:59 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'f525566b-8c46-4e62-bb83-42b6adb7a96b', 'x-runtime': '0.047788'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:12:59Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:12:59 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'f7c812b4-af6c-4c3c-9197-02e3e4a210ce', 'x-runtime': '0.058142'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:00Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:13:00Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:00 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '86679cfa-8b2b-4d3d-9225-4c77651cf20a', 'x-runtime': '0.034540'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:05Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:05 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '39c9391d-dfd4-4256-a88e-8079f2502ccb', 'x-runtime': '0.044358'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:07Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:07 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '54bee269-e10d-4355-9a41-04930ee30ad6', 'x-runtime': '0.037352'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:09Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:09 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '784148c0-2e7a-42a4-a9db-151e259d2c36', 'x-runtime': '0.037252'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:12Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:12 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'cb64ae14-1489-4a9c-bf29-5f067f0b5f28', 'x-runtime': '0.076549'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:14Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:14 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '0bfea520-579a-437c-b4ca-36566ddb0c38', 'x-runtime': '0.044269'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:19Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:19 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '6dc03ada-ef31-48cb-8dff-5663960f6869', 'x-runtime': '0.105794'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:19Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:19 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'b51ddb53-f922-456c-aaca-3cc161526651', 'x-runtime': '0.046404'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:22Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:22 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '2c2c771e-c1d3-4c7b-8625-90f561dd3452', 'x-runtime': '0.054031'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:26Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:26 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'ebca8b1c-da72-4182-8e66-5509ba3a6e4b', 'x-runtime': '0.058759'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:29Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:28 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'b755dd63-46e7-485f-9c27-eee662fbf82f', 'x-runtime': '0.043992'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:29Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:29 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': 'c8ee8af7-583a-47bb-89d0-761987042637', 'x-runtime': '0.035815'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:33Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:33 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '488cd0e7-3c22-463a-9280-f607716c3c89', 'x-runtime': '0.044642'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:35Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:35 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '821af371-4392-4be3-abf4-89431c9effb8', 'x-runtime': '0.032666'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:39Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:39 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '017c9b5f-40d5-4088-9af9-2fc886f2c8cf', 'x-runtime': '0.056452'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:40Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:40 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '9698721f-e504-4b08-8822-8afddec969eb', 'x-runtime': '0.032477'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:43Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:42 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '19f06986-dc35-4936-9346-2823e531a514', 'x-runtime': '0.091369'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:47Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:47 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '68b43c32-bc69-4c8c-a9a8-0650abb466df', 'x-runtime': '0.045286'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:49Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:49 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '4c2baba9-1a3e-4c1e-ba28-d0e0eb075c43', 'x-runtime': '0.151149'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:54Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:54 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '75d8c578-fb56-4221-ad59-99a636500d26', 'x-runtime': '0.094457'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:13:56Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:13:56 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '47262cbc-4f28-4502-b14b-6cff99d35b8f', 'x-runtime': '0.045133'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:14:06Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:14:06 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '3660b8e5-720c-4c4b-91a4-bf732f87e1e3', 'x-runtime': '0.041982'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:14:18Z",
+      "level": "error",
+      "message": "sync.failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:14:18 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '6b1f43cc-cfb5-4a30-a506-63b67b49f99f', 'x-runtime': '0.038451'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:15:08Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:15:08 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '674417cc-c822-4fed-993e-2d50e36276d0', 'x-runtime': '0.032308'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:16:06Z",
+      "level": "warn",
+      "message": "capabilities.sync_failed",
+      "error": "headers: {'date': 'Mon, 25 May 2026 12:16:06 GMT', 'content-type': 'application/json; charset=utf-8', 'transfer-encoding': 'chunked', 'connection': 'keep-alive', 'x-frame-options': 'SAMEORIGIN', 'x-xss-protection': '1; mode=block', 'x-content-type-options': 'nosniff', 'x-download-options': 'noopen', 'x-permitted-cross-domain-policies': 'none', 'referrer-policy': 'strict-origin-when-cross-origin', 'vary': 'Accept, Accept-Encoding, Origin', 'content-encoding': 'gzip', 'cache-control': 'no-cache', 'x-request-id': '4d12955c-6db7-482b-8d3b-9629a9853729', 'x-runtime': '0.043903'}, status_code: 404, body: {'error': 'record not found'}"
+    },
+    {
+      "ts": "2026-05-25T12:17:14Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "heyyy"
+    },
+    {
+      "ts": "2026-05-25T12:17:22Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:17:27Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:19:51Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:35:15Z",
+      "level": "info",
+      "message": "chat.greeting_fastpath",
+      "prompt": "heyyy"
+    },
+    {
+      "ts": "2026-05-25T12:35:20Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:35:22Z",
+      "level": "info",
+      "message": "connect.link_issued",
+      "provider": "github"
+    },
+    {
+      "ts": "2026-05-25T12:35:54Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "how many repos do i have in my accuont in github ?",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-25T12:40:23Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "great give me the list of top hugging face mdoesl for 2026 may",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-25T12:42:50Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "alright , whtt about open router , what do you think is the fasterst model on open router , the best and everything",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-25T12:45:54Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "perfect then lets also see if we can rasie a pr on a repo i have named documind ai and make it readme more professional",
+      "providers": [
+        "github"
+      ]
+    },
+    {
+      "ts": "2026-05-25T12:48:00Z",
+      "level": "info",
+      "message": "chat.started",
+      "prompt": "okay just tell me what canges can i do then",
+      "providers": [
+        "github"
+      ]
+    }
+  ]
+}
